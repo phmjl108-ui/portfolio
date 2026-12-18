@@ -2,6 +2,13 @@
 (function () {
   var URL_HIT = 'https://ymx-hmpark.tail2a33bf.ts.net/pv/hit';
   if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') return;
+  /* 본인 기기 제외: ?me=1 로 한 번 열면 그 기기·브라우저는 계속 기록 안 함(?me=0 으로 해제) */
+  try {
+    var me = new URLSearchParams(location.search).get('me');
+    if (me === '1') localStorage.setItem('pv_me', '1');
+    if (me === '0') localStorage.removeItem('pv_me');
+    if (localStorage.getItem('pv_me') === '1') return;
+  } catch (e) {}
   var sid;
   try { sid = sessionStorage.getItem('pv_sid'); if (!sid) { sid = Math.random().toString(36).slice(2) + Date.now().toString(36); sessionStorage.setItem('pv_sid', sid); } }
   catch (e) { sid = Math.random().toString(36).slice(2); }
