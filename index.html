@@ -483,7 +483,7 @@ strong { font-weight: 600; }
 </style>
 <link rel="stylesheet" href="renewal.css?v=1120merge">
 <link rel="stylesheet" href="home.css?v=14">
-<link rel="stylesheet" href="ai.css?v=12">
+<link rel="stylesheet" href="ai.css?v=13">
 <link rel="stylesheet" href="chat.css?v=2">
 <link rel="stylesheet" href="ds-real/xum.css?v=5">
 <link rel="stylesheet" href="ds-real/koreatech-xr.css?v=7">
@@ -897,6 +897,12 @@ strong { font-weight: 600; }
           <li><div><h3>결혼 준비가 첫 개인 프로젝트가 되다</h3><p>제 결혼식 축의대를 맡아 줄 사람들이 종이 장부와 계산기로 헤매지 않았으면 했습니다. 접수 프로그램을 만들고 당일 생길 일을 안내 탭에 미리 적었고, 식이 끝난 뒤에는 다녀간 분들 정리와 양가에 보낼 인사 문구까지 AI와 마무리했습니다. 필요한 도구를 직접 만들어 쓸 수 있다는 걸 이때 처음 실감했습니다.</p><img loading="lazy" src="assets/ai/app-chukui.webp" alt="축의금 접수 프로그램"></div></li>
           <li><div><h3>회사 메신저를 직접 만들어 보면 어떨까</h3><p>회사에서 쓰는 Teams 같은 메신저를 혼자서 어디까지 만들 수 있는지 궁금했습니다. 비용을 최소로 잡고 만든 '소곤'을 팀 사람들이 실제로 쓰기 시작했고, 폰 알림이 안 뜬다, 아이폰에서 키보드가 화면을 밀어낸다, 카톡처럼 쓰고 싶다는 이야기를 받아 두 달 가까이 118번 고쳤습니다. 밤마다 지난 대화를 지우는 기능이 늦게 돌아 낮 대화까지 지운 날도 있었는데, 전체 공지로 사과한 뒤 그 작업을 서버로 옮겼습니다.</p><img loading="lazy" src="assets/ai/app-sogon.webp?v=2" alt="소곤 메신저"></div></li>
           <li><div><h3>토큰 없이 나만의 아바타</h3><p>말하는 아바타를 만들려면 보통 유료 서비스나 사용량만큼 돈을 내는 AI가 필요합니다. 7월에 채팅창으로 3D를 띄워 봤던 걸 이번엔 제 컴퓨터 안에서 끝까지 해 보고 싶었습니다. 얼굴은 공개된 아바타 모델, 목소리는 10월에 만든 VoxCPM, 다듬기는 3D 툴 Blender로 엮어 Splat Studio를 만들었습니다. 사진 한 장과 할 말이면 됩니다.</p><img loading="lazy" src="assets/ai/app-splat.webp" alt="Splat Studio"></div></li>
+          <li><div><h3>자리를 비우면 잠기고, 내가 돌아오면 열리는 화면</h3><p>국가 보안 프로젝트와 보안 계약서를 쓴 프로젝트를 맡다 보니, 잠깐 자리를 비운 사이 화면이 열려 있는 게 늘 마음에 걸렸습니다. 잠금 단축키는 자꾸 잊고, 그렇다고 돌아올 때마다 비밀번호를 치는 건 번거로웠습니다. 그래서 책상에 있던 웹캠 하나로 얼굴을 보고 알아서 잠그고 여는 프로그램을 AI와 한 시간 남짓 만에 만들었습니다.</p><p>얼굴을 찾고 알아보는 부분은 공개된 얼굴 인식 모델로, 윈도우 잠금 화면에 붙는 부분은 C++로 직접 만들었습니다. 얼굴 등록 창과 컴퓨터를 켜면 자동으로 도는 것까지 넣었고, 잠갔다가 얼굴만으로 다시 여는 데 4초쯤 걸리는 걸 확인했습니다. 일반 웹캠이라 사진이나 영상에 속을 수 있다는 한계도 기록해 두었습니다. 그래서 이 프로그램은 다른 사람이 앉았을 때 막는 장치로만 쓰고, 비밀번호를 대신하는 용도로는 쓰지 않습니다.</p>
+            <div class="fl-flow" aria-label="얼굴인식 잠금 흐름">
+              <div class="fl-col"><span class="fl-tag">잠금</span><p><b>자리 비움 60초</b>얼굴이 하나도 안 보이면</p><p><b>모르는 얼굴 10초</b>등록 안 된 얼굴만 계속 보이면</p></div>
+              <div class="fl-mid"><b>윈도우 잠금</b><span>Win+L과 같은 진짜 잠금</span></div>
+              <div class="fl-col"><span class="fl-tag on">해제</span><p><b>등록한 얼굴 3번 연속</b>유사도 0.50 이상이면 잠금 화면을 엽니다</p><p><b>그 외</b>비밀번호나 PIN으로만 열림</p></div>
+            </div></div></li>
         </ol>
       </div>
     </article>

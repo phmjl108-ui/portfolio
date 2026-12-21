@@ -213,3 +213,13 @@ section.view.view-ai > section.aj-pipe, .aj-pipe { background: #0F1115; color: #
   .ds-type li { grid-template-columns: 1fr; gap: 4px; }
 }
 .ai-journey > li { grid-template-columns: 1fr; }
+
+/* 얼굴인식 잠금 흐름 */
+.fl-flow { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: center; margin-top: 16px; padding: 20px; border-radius: 16px; background: #0F1115; color: #C9CBD2; max-width: 640px; }
+.fl-col p { margin: 8px 0 0; padding: 10px 12px; border-radius: 10px; background: #1A1D24; font-size: 13px; line-height: 1.5; color: #A9ACB5; }
+.fl-col p b { display: block; color: #fff; font-size: 14px; }
+.fl-tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: #3A1F24; color: #FF8A8A; }
+.fl-tag.on { background: #163327; color: #6EE7A8; }
+.fl-mid { text-align: center; padding: 16px 14px; border-radius: 12px; background: #fff; color: #111; }
+.fl-mid b { display: block; font-size: 15px; } .fl-mid span { font-size: 12px; color: #666; }
+@media (max-width: 640px) { .fl-flow { grid-template-columns: 1fr; } }
