@@ -1,0 +1,63 @@
+/* 포트폴리오 챗봇 */
+.pfc-fab { position: fixed; right: 24px; bottom: 24px; z-index: 900; display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 20px; border: 0; border-radius: 999px; background: #191F28; color: #fff; font: 600 15px/1 Pretendard, system-ui, sans-serif; letter-spacing: -.01em; box-shadow: 0 8px 24px rgba(0,0,0,.18); cursor: pointer; }
+.pfc-fab .dot { width: 8px; height: 8px; border-radius: 50%; background: #3DD68C; box-shadow: 0 0 0 3px rgba(61,214,140,.25); }
+.pfc-fab.off .dot { background: #8B95A1; box-shadow: none; }
+.pfc-fab:focus-visible { outline: 3px solid #3182F6; outline-offset: 3px; }
+#toTopBtn { bottom: 88px !important; }
+
+.pfc-panel { position: fixed; right: 24px; bottom: 88px; z-index: 901; width: 380px; height: min(600px, calc(100vh - 120px)); display: flex; flex-direction: column; background: #fff; border-radius: 20px; box-shadow: 0 16px 48px rgba(0,0,0,.18), 0 0 0 1px rgba(0,0,0,.04); font: 15px/1.6 Pretendard, system-ui, sans-serif; color: #191F28; overflow: hidden; }
+.pfc-panel[hidden] { display: none; }
+.pfc-panel header { display: flex; align-items: center; justify-content: space-between; padding: 18px 20px 12px; }
+.pfc-panel header b { display: block; font-size: 16px; }
+.pfc-panel .st { font-size: 12px; color: #8B95A1; }
+.pfc-panel .st.on { color: #1B9E5A; } .pfc-panel .st.off { color: #E0503C; }
+.pfc-panel .x { width: 32px; height: 32px; border: 0; border-radius: 8px; background: #F2F4F6; font-size: 18px; line-height: 1; color: #4E5968; cursor: pointer; }
+.pfc-panel .tabs { display: flex; gap: 4px; margin: 0 20px 8px; padding: 4px; border-radius: 12px; background: #F2F4F6; }
+.pfc-panel .tabs button { flex: 1; height: 34px; border: 0; border-radius: 9px; background: transparent; font: 600 13px Pretendard, sans-serif; color: #6B7684; cursor: pointer; }
+.pfc-panel .tabs button[aria-selected="true"] { background: #fff; color: #191F28; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.pfc-panel .pane { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.pfc-panel .pane[hidden] { display: none; }
+.pfc-panel .log { flex: 1; overflow-y: auto; padding: 8px 20px 12px; display: flex; flex-direction: column; gap: 8px; }
+.pfc-panel .b { max-width: 86%; padding: 10px 14px; border-radius: 16px; font-size: 14px; line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+.pfc-panel .b.bot { align-self: flex-start; background: #F2F4F6; border-top-left-radius: 6px; }
+.pfc-panel .b.user { align-self: flex-end; background: #3182F6; color: #fff; border-top-right-radius: 6px; }
+.pfc-panel .b.me { align-self: flex-start; background: #E8F3FF; border-top-left-radius: 6px; }
+.pfc-panel .b small { display: block; font-size: 11px; opacity: .75; margin-top: 4px; }
+.pfc-panel .b.me small { margin: 0 0 4px; color: #1B64DA; opacity: 1; font-weight: 600; }
+.pfc-panel .b a { color: inherit; text-decoration: underline; }
+.pfc-panel .sug { display: flex; flex-wrap: wrap; gap: 6px; }
+.pfc-panel .sug button { border: 1px solid #E5E8EB; background: #fff; border-radius: 999px; padding: 7px 12px; font: 500 13px Pretendard, sans-serif; color: #333D4B; cursor: pointer; }
+.pfc-panel .sug button:hover { border-color: #3182F6; color: #1B64DA; }
+.pfc-panel .typing { display: inline-flex; gap: 4px; }
+.pfc-panel .typing i { width: 6px; height: 6px; border-radius: 50%; background: #8B95A1; animation: pfc-dot 1s infinite; }
+.pfc-panel .typing i:nth-child(2) { animation-delay: .15s; } .pfc-panel .typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes pfc-dot { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+.pfc-panel .ctx { display: flex; align-items: flex-start; gap: 8px; margin: 0 20px 8px; padding: 8px 10px; border-radius: 10px; background: #E8F3FF; font-size: 12px; line-height: 1.5; color: #1B64DA; }
+.pfc-panel .ctx[hidden] { display: none; }
+.pfc-panel .ctx span { flex: 1; }
+.pfc-panel .ctx button { border: 0; background: none; color: #1B64DA; font-size: 16px; line-height: 1; cursor: pointer; }
+.pfc-panel form.ask { display: flex; gap: 8px; padding: 0 20px; }
+.pfc-panel form.ask textarea { flex: 1; resize: none; max-height: 96px; border: 1px solid #E5E8EB; border-radius: 12px; padding: 10px 12px; font: 14px/1.5 Pretendard, sans-serif; }
+.pfc-panel button[type="submit"] { border: 0; border-radius: 12px; padding: 0 16px; background: #3182F6; color: #fff; font: 600 14px Pretendard, sans-serif; cursor: pointer; }
+.pfc-panel form.ask button[type="submit"] { height: 44px; align-self: flex-end; }
+.pfc-panel textarea:focus, .pfc-panel input:focus { outline: 2px solid #3182F6; outline-offset: -1px; border-color: transparent; }
+.pfc-panel .note { margin: 8px 20px 14px; font-size: 11px; color: #8B95A1; }
+.pfc-panel form.msg { display: flex; flex-direction: column; gap: 8px; padding: 4px 20px 20px; overflow-y: auto; }
+.pfc-panel form.msg .ctx { margin: 0; }
+.pfc-panel .lead { font-size: 13px; color: #4E5968; margin-bottom: 4px; }
+.pfc-panel form.msg input, .pfc-panel form.msg textarea { border: 1px solid #E5E8EB; border-radius: 12px; padding: 10px 12px; font: 14px/1.5 Pretendard, sans-serif; resize: vertical; }
+.pfc-panel form.msg button[type="submit"] { height: 44px; }
+.pfc-panel .done { font-size: 13px; color: #1B9E5A; }
+.pfc-panel .done a { color: #1B64DA; }
+
+.pfc-menu { position: fixed; z-index: 950; min-width: 200px; padding: 6px; border-radius: 12px; background: #fff; box-shadow: 0 8px 28px rgba(0,0,0,.18), 0 0 0 1px rgba(0,0,0,.05); }
+.pfc-menu[hidden] { display: none; }
+.pfc-menu button { display: block; width: 100%; text-align: left; border: 0; background: none; border-radius: 8px; padding: 10px 12px; font: 500 14px Pretendard, sans-serif; color: #191F28; cursor: pointer; }
+.pfc-menu button:hover, .pfc-menu button:focus-visible { background: #F2F4F6; outline: none; }
+
+@media (max-width: 520px) {
+  .pfc-fab { right: 16px; bottom: 16px; }
+  .pfc-panel { right: 8px; left: 8px; bottom: 76px; width: auto; height: calc(100vh - 100px); }
+}
+@media (prefers-reduced-motion: reduce) { .pfc-panel .typing i { animation: none; } }
+.pfc-panel .b .wait { margin-top: 6px; color: #8B95A1; opacity: 1; }
