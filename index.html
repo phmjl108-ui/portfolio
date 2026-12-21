@@ -483,7 +483,7 @@ strong { font-weight: 600; }
 </style>
 <link rel="stylesheet" href="renewal.css?v=1120merge">
 <link rel="stylesheet" href="home.css?v=14">
-<link rel="stylesheet" href="ai.css?v=13">
+<link rel="stylesheet" href="ai.css?v=14">
 <link rel="stylesheet" href="chat.css?v=2">
 <link rel="stylesheet" href="ds-real/xum.css?v=5">
 <link rel="stylesheet" href="ds-real/koreatech-xr.css?v=7">
@@ -728,6 +728,11 @@ strong { font-weight: 600; }
         <div class="aj-cmp">
           <figure><img loading="lazy" src="assets/ai/cmp-figma.webp" alt="Figma AI가 만든 패널: 둥근 사각형에 작은 삼각형"><figcaption><b>Figma AI</b>둥근 사각형에 작은 삼각형을 붙인 일반 카드가 나왔습니다. 깎인 모서리를 그리지 못하고 기본 도형으로 바꿨고, 패널 하나에 도형이 30개 넘게 쌓였습니다.</figcaption></figure>
           <figure><img loading="lazy" src="assets/ai/cmp-claude.webp" alt="Claude가 만든 패널: 모서리를 깎은 SF 패널"><figcaption><b>Claude</b>모서리를 깎은 테두리와 꺾쇠 장식을 좌표로 직접 그려 참고 이미지에 가까운 형태가 나왔습니다. 다만 크기를 바꾸면 각도가 틀어져서 Figma에서 다시 다듬어야 했습니다.</figcaption></figure>
+        </div>
+        <p>아이콘에서도 같은 차이가 났습니다. 기본 아이콘 21개를 주고 배경·테두리·색·크기를 바꾼 변형 세트를 두 도구에 각각 만들게 했습니다. 아래는 그중 6개를 Figma 파일의 값 그대로 옮겨 그린 것입니다.</p>
+        <div class="aj-cmp is-stack">
+          <figure><img loading="lazy" src="assets/ai/cmp-icon-claude.svg" alt="Claude가 만든 아이콘 변형 7줄: 기본, 채움, 얇은 선, 원 안 채움, 원 테두리, 사각 테두리, 투톤"><figcaption><b>Claude</b>변형마다 아이콘을 새로 그렸습니다. 원 안 채움은 아이콘 모양을 원에서 비워 냈고, 테두리형은 틀 안에 들어가도록 아이콘을 줄여 다시 그렸습니다. 변형 하나하나가 컴포넌트로 만들어져서 바로 가져다 쓸 수 있었습니다.</figcaption></figure>
+          <figure><img loading="lazy" src="assets/ai/cmp-icon-figma.svg" alt="Figma AI가 만든 아이콘 변형 7줄: 틀이 세로 캡슐이고 테두리형과 큰 크기는 아이콘이 배경에 묻혀 보이지 않음"><figcaption><b>Figma AI</b>기본 아이콘은 그대로 두고 바깥에 틀만 씌웠습니다. 틀이 24×40으로 잡혀 원 대신 세로 캡슐이 됐고, 테두리형과 큰 크기는 아이콘 선 색이 거의 검정(#1F1F24)으로 들어가 어두운 배경에서 보이지 않았습니다. 컴포넌트가 아닌 일반 프레임이라 세트로 관리할 수도 없었습니다.</figcaption></figure>
         </div>
         <p>그 뒤로 일을 나눴습니다. 스타일, 베리언트, 컴포넌트, 변수, 오토레이아웃처럼 Figma 기능을 다루는 일은 Figma AI가 맡고, 형태가 곧 개성인 그래픽은 Claude가 그린 다음 Figma에서 컴포넌트로 마감합니다. 부품 사진을 벡터 그림으로 다시 그리는 일은 9월부터 11월 초까지 ChatGPT로 했습니다.</p>
         <p class="aj-memo">이때 정한 것 — AI가 파일을 고치기 전에는 무엇을 바꿀지 먼저 보고하게 한다. 답은 한국어로만 받는다. 도구마다 잘하는 일이 다르니 같은 일을 시키지 않는다.</p>

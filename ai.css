@@ -144,6 +144,8 @@ section.view.view-ai > section.aj-pipe, .aj-pipe { background: #0F1115; color: #
 .aj-cmp figure { margin: 0; }
 .aj-cmp img { display: block; width: 100%; border-radius: 12px; background: #F2F2F4; }
 .aj-cmp figcaption { margin-top: 12px; font-size: 14px; line-height: 1.7; color: var(--aj-sub); }
+.aj-cmp.is-stack { grid-template-columns: 1fr; gap: 32px; }
+.aj-cmp.is-stack img { background: none; }
 .aj-cmp figcaption b { display: block; font-size: 15px; color: var(--aj-ink); margin-bottom: 4px; }
 
 /* 디자인 시스템 쇼케이스 (토스 문서 톤) */
