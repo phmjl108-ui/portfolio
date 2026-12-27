@@ -69,6 +69,11 @@
 .ai-tabs button { font: inherit; font-size: 14px; font-weight: 600; padding: 9px 16px; border: 0; border-radius: 999px; background: transparent; color: #666; cursor: pointer; }
 .ai-tabs button[aria-selected="true"] { background: #fff; color: var(--aj-ink); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
 .ai-tabpanel[hidden] { display: none; }
+@media (max-width: 720px) {
+  .ai-tabs { display: flex; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .ai-tabs::-webkit-scrollbar { display: none; }
+  .ai-tabs button { flex: none; white-space: nowrap; padding: 8px 14px; }
+}
 .ai-env { border-top: 1px solid var(--aj-line); }
 .ai-env > div { display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--aj-line); }
 .ai-env dt { font-size: 14px; font-weight: 700; color: var(--aj-ink); }
