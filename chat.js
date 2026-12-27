@@ -1,7 +1,7 @@
 /* 포트폴리오 챗봇: 플로팅 버튼 + 오른쪽 클릭 "이 부분 질문하기" + 직접 문의 + 답장 확인 */
 (function () {
   var LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-  var BASE = window.PF_CHAT_URL || (LOCAL ? 'http://127.0.0.1:8793' : 'https://ymx-hmpark.tail2a33bf.ts.net');
+  var BASE = window.PF_CHAT_URL || (LOCAL ? 'http://127.0.0.1:8793' : 'https://hm-mac.tail2a33bf.ts.net');
   var EMAIL = 'phmjl104@naver.com';
   var sid;
   try { sid = localStorage.getItem('pf_chat_sid'); if (!sid) { sid = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem('pf_chat_sid', sid); } } catch (e) { sid = Math.random().toString(36).slice(2); }
