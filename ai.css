@@ -70,7 +70,7 @@
 .ai-tabs button[aria-selected="true"] { background: #fff; color: var(--aj-ink); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
 .ai-tabpanel[hidden] { display: none; }
 @media (max-width: 720px) {
-  .ai-tabs { display: flex; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .ai-tabs { display: inline-flex; flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .ai-tabs::-webkit-scrollbar { display: none; }
   .ai-tabs button { flex: none; white-space: nowrap; padding: 8px 14px; }
 }
